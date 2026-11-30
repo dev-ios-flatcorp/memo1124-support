@@ -1,16 +1,3 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>memoapp1130 プライバシーポリシー</title>
-<style>
-  body { font-family: -apple-system, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.8; color: #222; }
-  h1 { font-size: 1.5rem; }
-  h2 { font-size: 1.1rem; margin-top: 2rem; }
-</style>
-</head>
-<body>
 <h1>memoapp1130 プライバシーポリシー</h1>
 <p>iPad アプリ「memoapp1130」（以下「本アプリ」）における利用者情報の取り扱いについて、以下のとおり定めます。</p>
 
